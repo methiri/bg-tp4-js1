@@ -1,37 +1,42 @@
 
-"use strict"; // Mode strict : diapositive 51
+"use strict"; // Slide 51 : activation du mode strict.
 
 // Exercice 1
 
-// Diapositive 45 : déclaration des fonctions
-// Diapositive 33 : affichage avec console.log()
+// Slide 45 : déclaration des fonctions.
 
-// F1 : afficher le nom
+// Fonction f1 : affiche le nom.
 function f1() {
+    // Slide 33 : affichage dans la console avec console.log().
     console.log("John");
 }
 
-// F2 : afficher le prénom
+// Fonction f2 : affiche le prénom.
 function f2() {
+    // Slide 33 : affichage dans la console avec console.log().
     console.log("Doe");
 }
 
-// F3 : afficher le nom et le prénom
+// Fonction f3 : affiche le nom et le prénom.
 function f3() {
+    // Slide 33 : affichage dans la console avec console.log().
     console.log("John-Doe");
 }
 
-// F4 : afficher l'âge
+// Fonction f4 : affiche l'âge.
 function f4() {
+    // Slide 33 : affichage dans la console avec console.log().
     console.log(30);
 }
 
-// F5 : afficher la note
+// Fonction f5 : affiche la note.
 function f5() {
+    // Slide 33 : affichage dans la console avec console.log().
     console.log(15);
 }
 
-// F6 : afficher Pi
+// Fonction f6 : affiche la valeur de Pi.
 function f6() {
+    // Slide 33 : affichage dans la console avec console.log().
     console.log(3.14);
 }
